@@ -1,0 +1,7 @@
+# Local API key configuration
+config.txt
+
+# Build output and logs
+target/
+out/
+*.log
