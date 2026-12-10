@@ -1,0 +1,4 @@
+STUDENT|25000001|Demo Student One|pass123|KK1
+STUDENT|25000002|Demo Student Two|pass123|KK2
+STUDENT|25000003|Demo Student Three|pass123|KK3
+ADMIN|A001|Demo Administrator|admin123|Campus Office
