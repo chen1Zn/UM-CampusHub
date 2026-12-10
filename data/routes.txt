@@ -1,0 +1,8 @@
+P07|P01|From KK8 walk south along Lingkaran Wawasan past the Kinabalu / Tun Ahmad Zaidi bus stop to FSKTM (about 250 m)|3|258,150;295,180;285,240;320,290;358,287
+P01|P02|From FSKTM follow Lingkaran Wawasan south past Kolej Kediaman Keempat and LDMRC, turn left towards the Fakulti Sains roundabout, then follow Lingkungan Budi south to the Main Library (about 1.3 km)|16|358,287;325,365;410,400;455,470;466,560;462,660;470,800;560,835;680,840;712,900;745,945;752,1030;708,1036
+P01|P05|From FSKTM follow Lingkaran Wawasan south to LDMRC, then take Lengkok Bahasa east to the Student Health Clinic next to Musolla Al-Majid (about 900 m)|11|358,287;325,365;410,400;455,470;466,560;462,660;470,800;475,880;520,893;568,903
+P05|P02|From the clinic walk east to the Fakulti Sains roundabout, then follow Lingkungan Budi south to the Main Library (about 400 m)|5|568,903;680,893;712,900;745,945;752,1030;708,1036
+P02|P04|From the Main Library go north on Lingkungan Budi to the roundabout, turn right onto Lingkungan Budi (east) and walk to Dewan Tunku Canselor (about 400 m)|5|708,1036;752,1030;752,950;800,905;900,903;937,934
+P02|P06|From the Main Library cross Lingkungan Budi and walk east to Kompleks Perdanasiswa (about 200 m)|2|708,1036;752,1030;790,1020;861,1034
+P06|P08|From Kompleks Perdanasiswa walk east past the surau to Bangunan Canseleri (about 300 m)|3|861,1034;900,985;980,985;1043,1049
+P03|P06|From the Student Affairs Division follow the signboards to Kompleks Perdanasiswa|6|-

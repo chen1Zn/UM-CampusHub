@@ -1,0 +1,3 @@
+G01|Replace matric card|P03|Check which documents you need (e.g. IC or passport);Fill in the replacement request form at the counter;Pay the replacement fee if one applies;Collect the new card when you are notified
+G02|See a doctor at the clinic|P05|Bring your matric card;Register at the clinic counter;Wait for your number to be called;Collect any medicine or medical certificate given
+G03|Borrow a book from the library|P02|Search the library catalogue for the book;Note the call number and find the shelf;Borrow it at the counter or self-service machine with your matric card

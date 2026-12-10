@@ -1,0 +1,5 @@
+R01|Main Library Discussion Room 1|Main Library Level 2|6|OPEN
+R02|Main Library Discussion Room 2|Main Library Level 2|4|OPEN
+R03|Main Library Study Pod 1|Main Library Level 3|1|OPEN
+R04|Main Library Discussion Room 3|Main Library Level 3|8|CLOSED
+R05|Faculty Study Room 1|Faculty Building Level 1|10|OPEN

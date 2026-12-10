@@ -1,0 +1,7 @@
+# Copy this file to config.txt (same folder as pom.xml) and replace sk-your-ilmu-key
+# below with your own ILMU API key. Get a key at https://console.ilmu.ai (API Keys).
+# Never commit config.txt or put it in the submission zip.
+# ilmu-glm-5.3-flash is covered by the WIX1002 UM Hackathon token plan (redeem the invite code
+# from YTL first); ilmu-mini-v3.3 is billed to the pay-as-you-go RM credit instead.
+api_key=sk-your-ilmu-key
+model=ilmu-glm-5.3-flash
